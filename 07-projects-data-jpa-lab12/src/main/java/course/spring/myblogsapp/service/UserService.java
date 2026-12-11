@@ -1,8 +1,8 @@
 package course.spring.myblogsapp.service;
 
 import course.spring.myblogsapp.entity.User;
+import jakarta.validation.Valid;
 
-import javax.validation.Valid;
 import java.util.List;
 
 public interface UserService {

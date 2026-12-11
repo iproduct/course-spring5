@@ -1,13 +1,13 @@
 package course.spring.myblogsapp.entity;
 
-import com.sun.istack.NotNull;
+import jakarta.persistence.Entity;
+import jakarta.persistence.OneToMany;
+import jakarta.persistence.Table;
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Size;
 import lombok.*;
 
-import javax.persistence.Entity;
-import javax.persistence.Enumerated;
-import javax.persistence.OneToMany;
-import javax.persistence.Table;
-import javax.validation.constraints.Size;
+
 import java.util.ArrayList;
 import java.util.List;
 

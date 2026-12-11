@@ -37,7 +37,8 @@ public class AuthController {
     }
 
     @PostMapping("/register")
-    public String registerNewUser(@Valid @ModelAttribute("user") User user, final BindingResult binding, RedirectAttributes redirectAttributes) {
+    public String registerNewUser(@Valid @ModelAttribute("user") User user, final BindingResult binding,
+                                  RedirectAttributes redirectAttributes) {
         if (binding.hasErrors()) {
             log.error("Error registering user: {}", binding.getAllErrors());
             redirectAttributes.addFlashAttribute("user", user);
@@ -75,7 +76,7 @@ public class AuthController {
                         RedirectAttributes redirectAttributes,
                         HttpServletRequest request
 //                        HttpSession httpSession,
-//                        SessionStatus
+//                        SessionStatus status
                         ) {
         User loggedUser = authService.login(username, password);
         if (loggedUser == null) {

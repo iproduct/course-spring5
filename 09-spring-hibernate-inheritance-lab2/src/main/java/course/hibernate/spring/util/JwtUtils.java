@@ -9,6 +9,8 @@ import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.stereotype.Component;
 
 import jakarta.annotation.PostConstruct;
+
+import javax.crypto.SecretKey;
 import java.util.Date;
 import java.util.HashMap;
 import java.util.Map;
@@ -20,8 +22,11 @@ public class JwtUtils {
     public static final long JWT_TOKEN_VALIDITY = 1 * 60 * 60; //1 hour
 
     // get secret from environment variable instead
-    @Value("${jwt.secret}")
-    private String secret;
+//    @Value("${jwt.secret}")
+//    private String secret;
+
+    private SecretKey secret = io.jsonwebtoken.security.Keys.secretKeyFor(SignatureAlgorithm.HS512);
+
 
 //    @PostConstruct
 //    public void init() {
@@ -45,8 +50,13 @@ public class JwtUtils {
 
     //for retrieveing any information from token we will need the secret key
     private Claims getAllClaimsFromToken(String token) {
-        return Jwts.parser().setSigningKey(secret).parseClaimsJws(token).getBody();
+        return Jwts.parser()
+                .verifyWith(secret)
+//                .setSigningKeyResolver(signingKeyResolver)
+                .build()
+                .parseClaimsJws(token).getPayload();
     }
+
 
     //check if the token has expired
     private Boolean isTokenExpired(String token) {

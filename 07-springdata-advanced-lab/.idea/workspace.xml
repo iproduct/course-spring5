@@ -5,21 +5,36 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c99c3bc1-3d8c-43b3-a064-a32062ad986c" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/../07-jpa-codefirst-lab/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/.idea/dataSources.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../07-jpa-codefirst-lab/.idea/dataSources/68d97674-fe15-482a-9e9a-7450d63b58f5.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/.idea/dataSources/68d97674-fe15-482a-9e9a-7450d63b58f5.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../07-jpa-codefirst-lab/04-jpa-codefirst-lab.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/04-jpa-codefirst-lab.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/META-INF/persistence.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/course/springdata/codefirst/JpaCodeFirstMain.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/course/springdata/codefirst/entity/Car.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/course/springdata/codefirst/entity/Company.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/course/springdata/codefirst/entity/Driver.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/course/springdata/codefirst/entity/Plane.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/course/springdata/codefirst/entity/PlateNumber.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/course/springdata/codefirst/entity/Truck.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/course/springdata/codefirst/entity/Vehicle.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../06-restmvc-jdbc-boot/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/../06-restmvc-jdbc-boot/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../07-jpa-codefirst-lab/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../07-jpa-codefirst-lab/src/main/java/course/springdata/codefirst/JpaCodeFirstMain.java" beforeDir="false" afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/src/main/java/course/springdata/codefirst/JpaCodeFirstMain.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../07-jpa-codefirst-lab/src/main/java/course/springdata/codefirst/entity/Driver.java" beforeDir="false" afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/src/main/java/course/springdata/codefirst/entity/Driver.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../07-jpa-codefirst-lab/src/main/java/course/springdata/codefirst/entity/Plane.java" beforeDir="false" afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/src/main/java/course/springdata/codefirst/entity/Plane.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../07-jpa-codefirst-lab/src/main/resources/META-INF/persistence.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/src/main/resources/META-INF/persistence.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/META-INF/persistence.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/META-INF/persistence.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/course/springdata/codefirst/JpaCodeFirstMain.class" beforeDir="false" afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/course/springdata/codefirst/JpaCodeFirstMain.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/course/springdata/codefirst/entity/Driver.class" beforeDir="false" afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/course/springdata/codefirst/entity/Driver.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/course/springdata/codefirst/entity/Plane.class" beforeDir="false" afterPath="$PROJECT_DIR$/../07-jpa-codefirst-lab/target/classes/course/springdata/codefirst/entity/Plane.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/settings.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/src/main/java/course/spring/myblogsapp/MyblogsAppApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/src/main/java/course/spring/myblogsapp/ProjectsDataJpaApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/src/main/java/course/spring/myblogsapp/entity/BaseEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/src/main/java/course/spring/myblogsapp/entity/BaseEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/src/main/java/course/spring/myblogsapp/entity/Company.java" beforeDir="false" afterPath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/src/main/java/course/spring/myblogsapp/entity/Company.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/src/main/java/course/spring/myblogsapp/entity/Project.java" beforeDir="false" afterPath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/src/main/java/course/spring/myblogsapp/entity/Project.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/src/main/java/course/spring/myblogsapp/entity/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/src/main/java/course/spring/myblogsapp/entity/User.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/src/main/java/course/spring/myblogsapp/service/UserService.java" beforeDir="false" afterPath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/src/main/java/course/spring/myblogsapp/service/UserService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/src/main/java/course/spring/myblogsapp/service/UserServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/../07-projects-data-jpa-lab12/src/main/java/course/spring/myblogsapp/service/UserServiceImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/course/springdata/advanced/dao/ShampooRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/course/springdata/advanced/dao/ShampooRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/course/springdata/advanced/init/AppInitializer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/course/springdata/advanced/init/AppInitializer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09-spring-hibernate-inheritance-lab2/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/../09-spring-hibernate-inheritance-lab2/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../09-spring-hibernate-inheritance-lab2/src/main/java/course/hibernate/spring/util/JwtUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/../09-spring-hibernate-inheritance-lab2/src/main/java/course/hibernate/spring/util/JwtUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../15-spring-blogs-api-jpa/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/../15-spring-blogs-api-jpa/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../15-spring-blogs-api-jpa/src/main/java/course/spring/blogs/web/jwt/JwtUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/../15-spring-blogs-api-jpa/src/main/java/course/spring/blogs/web/jwt/JwtUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../vehicles_v2/src/main/java/demos/spring/vehicles/web/AuthController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../vehicles_v2/src/main/java/demos/spring/vehicles/web/AuthController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../vehicles_v2/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/../vehicles_v2/src/main/resources/application.properties" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -41,6 +56,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "iproduct"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/iproduct/course-spring5.git",
+    "accountId": "d2beab1f-b49c-4200-ada1-8bf9db4401c6"
+  }
+}]]></component>
   <component name="GoLibraries">
     <option name="indexEntireGoPath" value="true" />
   </component>
@@ -56,15 +83,19 @@
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
-        <option name="mavenHome" value="C:\Users\office27\.m2\wrapper\dists\apache-maven-3.6.3-bin\1iopthnavndlasol9gbrbg6bf2\apache-maven-3.6.3" />
+        <option name="customMavenHome" value="C:\Users\office27\.m2\wrapper\dists\apache-maven-3.6.3-bin\1iopthnavndlasol9gbrbg6bf2\apache-maven-3.6.3" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
       </MavenGeneralSettings>
     </option>
   </component>
   <component name="ProjectCodeStyleSettingsMigration">
     <option name="version" value="2" />
   </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1
+}]]></component>
   <component name="ProjectId" id="1jsbBTlSH8p7WjL5sMnxh9VDPaT" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+  <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
   </component>
   <component name="ProjectViewState">
@@ -72,27 +103,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
-    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
-    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
-    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
-    &quot;RunOnceActivity.go.formatter.settings.were.checked&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.go.migrated.go.modules.settings&quot;: &quot;true&quot;,
-    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
-    &quot;go.import.settings.migrated&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
-    &quot;spring.configuration.checksum&quot;: &quot;4766c21fde39bbf857c39b5108cb04b4&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.go.formatter.settings.were.checked": "true",
+    "RunOnceActivity.go.migrated.go.modules.settings": "true",
+    "Spring Boot.SpringdataAdvancedApplication.executor": "Run",
+    "WebServerToolWindowFactoryState": "false",
+    "git-widget-placeholder": "master",
+    "go.import.settings.migrated": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.0",
+    "spring.configuration.checksum": "4766c21fde39bbf857c39b5108cb04b4",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="D:\CourseSpringData\git\spring-data\07-springdata-advanced-lab\src\main\resources" />
@@ -138,6 +174,14 @@
       </method>
     </configuration>
   </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.26094.121" />
+        <option value="bundled-js-predefined-d6986cc7102b-b26f3e71634d-JavaScript-IU-251.26094.121" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -152,6 +196,7 @@
       <workItem from="1608740843967" duration="2722000" />
       <workItem from="1733951324111" duration="2203000" />
       <workItem from="1734549495658" duration="1379000" />
+      <workItem from="1797005984847" duration="1824000" />
     </task>
     <task id="LOCAL-00001" summary="07-springdata-advanced-lab initial commit">
       <created>1604598525694</created>

@@ -3,13 +3,12 @@ package course.spring.myblogsapp.service;
 import course.spring.myblogsapp.dao.UserRepository;
 import course.spring.myblogsapp.entity.User;
 import course.spring.myblogsapp.exception.NonExisitingEntityException;
+import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.validation.annotation.Validated;
 
-
-import javax.validation.Valid;
 import java.util.List;
 
 @Service

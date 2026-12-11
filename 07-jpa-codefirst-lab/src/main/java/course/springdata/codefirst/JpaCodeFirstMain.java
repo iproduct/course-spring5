@@ -3,10 +3,7 @@ package course.springdata.codefirst;
 import course.springdata.codefirst.entity.*;
 import org.hibernate.query.criteria.internal.path.RootImpl;
 
-import javax.persistence.EntityManager;
-import javax.persistence.EntityManagerFactory;
-import javax.persistence.Persistence;
-import javax.persistence.TypedQuery;
+import javax.persistence.*;
 import javax.persistence.criteria.CriteriaBuilder;
 import javax.persistence.criteria.CriteriaQuery;
 import javax.persistence.criteria.ParameterExpression;
@@ -54,11 +51,11 @@ public class JpaCodeFirstMain {
 //        em.persist(company1);
 //        em.getTransaction().commit(); //end of transaction
 
-        // Find different types of entities by Id
-//        Car found = em.find(Car.class, 1L);
-//        System.out.printf("Found car1: %s%n", found);
-//        Truck truck = em.find(Truck.class, 2L);
-//        System.out.printf("Found truck1: %s%n", truck);
+//         Find different types of entities by Id
+        Car found = em.find(Car.class, 1L);
+        System.out.printf("Found car1: %s%n", found);
+        Truck truck = em.find(Truck.class, 2L);
+        System.out.printf("Found truck1: %s%n", truck);
         Driver driver = em.find(Driver.class, 1L);
 
         System.out.printf("Found driver1: %s%n", driver);
@@ -76,7 +73,7 @@ public class JpaCodeFirstMain {
         ParameterExpression<String> name = cb.parameter(String.class, "name");
         query.select(Company_).where(cb.equal(Company_.get("name"), name));
         TypedQuery<Company> typedQuery = em.createQuery(query);
-        Company companyFound = typedQuery.setParameter("name", "Software AD").getSingleResult();
+        Company companyFound = typedQuery.setParameter("name", "Acme Inc.").getSingleResult();
 
         System.out.printf("Company '%s' planes:%n", companyFound);
         for(Plane p : companyFound.getPlanes()) {
